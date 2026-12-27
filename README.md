@@ -39,8 +39,7 @@ ___
 
 👏 **Contact**:
 
-*Realtime comminication* - `#shadertoy:matrix.org` </br>
-invite link [matrix.to](https://matrix.to/#/#shadertoy:matrix.org) </br>
+*Realtime comminication* - ... message anywhere or email - il respond we connect somehow. (too much bots spam else)
 
 <i>or email</i> `s48gs.w <at> gmail {dot} com` 
 
